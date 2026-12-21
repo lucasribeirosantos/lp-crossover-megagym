@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Multi Crossover Smith com Rack Integrado | MegaGym</title>
-<meta name="description" content="Multi Crossover Smith MegaGym: Smith com barra guiada, crossover de polias móveis, rack de supino e agachamento, pulley e barra fixa em um único equipamento. Baterias de 82 ou 122 kg por lado. A partir de R$ 14.890 no Pix ou 15x sem juros.">
+<meta name="description" content="Multi Crossover Smith MegaGym: Smith com barra guiada, crossover de polias móveis, rack de supino e agachamento, pulley e barra fixa em um único equipamento. Baterias de 82 ou 122 kg por lado. A partir de R$ 15.790 no Pix ou 12x sem juros.">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
@@ -583,6 +583,37 @@ body{background:#000}
 .ship-r .btn{padding:14px 24px;font-size:13px;min-height:48px}
 .final-smith{position:relative;width:min(340px,62vw);margin:0 auto 26px;filter:drop-shadow(0 40px 50px rgba(0,0,0,.8))}
 .sticky-cta .p b span{font:inherit;color:inherit}
+/* ===== Home gyms de clientes (carrossel) ===== */
+.ugc{padding:clamp(70px,9vw,130px) 0;background:var(--ink-2);border-block:1px solid var(--line);overflow:hidden}
+.ugc-top{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,56px)}
+.ugc-top .sec-head{margin-bottom:0}
+.ugc-rate{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);margin-top:4px}
+.ugc-rate b{color:var(--text);font-weight:800}
+.ugc-stars{color:#ffd000;letter-spacing:2px;font-size:16px}
+.ugc-nav{display:flex;gap:10px}
+.ugc-nav button{width:52px;height:52px;border-radius:999px;border:1px solid var(--line-2);display:grid;place-items:center;transition:background .3s,border-color .3s,color .3s}
+.ugc-nav button:hover{background:var(--orange);border-color:var(--orange);color:#000}
+.ugc-nav button:disabled{opacity:.35;pointer-events:none}
+.ugc-nav svg{width:20px;height:20px}
+.ugc-scroll{overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(var(--gutter),calc((100vw - 1320px)/2 + var(--gutter)));-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
+.ugc-scroll::-webkit-scrollbar{display:none}
+.ugc-track{display:flex;gap:16px;width:max-content;padding:0 max(var(--gutter),calc((100vw - 1320px)/2 + var(--gutter)))}
+.ugc-card{scroll-snap-align:start;width:clamp(250px,24vw,300px);flex:none;display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:var(--ink-3);border:1px solid var(--line)}
+.ugc-media{position:relative;aspect-ratio:9/14;background:#000;overflow:hidden}
+.ugc-media img,.ugc-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ugc-tag{position:absolute;left:12px;top:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:999px;background:rgba(10,10,10,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.ugc-tag i{width:7px;height:7px;border-radius:50%;background:var(--orange)}
+.ugc-snd{position:absolute;right:12px;bottom:12px;z-index:2;width:44px;height:44px;border-radius:999px;background:rgba(10,10,10,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;transition:background .3s,color .3s}
+.ugc-snd:hover,.ugc-snd.on{background:var(--orange);color:#000}
+.ugc-snd svg{width:20px;height:20px}
+.ugc-snd .w{display:none}.ugc-snd.on .w{display:inline}.ugc-snd.on .x{display:none}
+.ugc-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.ugc-body q{font-size:15px;line-height:1.5;color:var(--text);quotes:"\201C" "\201D"}
+.ugc-who{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
+.ugc-who b{color:var(--text);font-weight:800}
+.ugc-who .st{color:#ffd000;letter-spacing:1px;font-size:12px}
+.ugc-note{margin-top:22px;font-size:12px;color:var(--muted-2)}
+@media (max-width:600px){.ugc-nav{display:none}.ugc-card{width:76vw}}
 </style>
 </head>
 <body>
@@ -600,8 +631,8 @@ body{background:#000}
 <!-- TOPBAR -->
 <div class="topbar" role="note">
   <div class="topbar-track">
-    <span>Frete grátis Black Friday*</span><span>12 meses de garantia</span><span>15x sem juros no cartão</span><span>10% off no Pix</span><span>Em estoque</span><span>Não precisa fixar no chão nem na parede</span>
-    <span>Frete grátis Black Friday*</span><span>12 meses de garantia</span><span>15x sem juros no cartão</span><span>10% off no Pix</span><span>Em estoque</span><span>Não precisa fixar no chão nem na parede</span>
+    <span>Frete grátis em 12 estados*</span><span>12 meses de garantia</span><span>12x sem juros no cartão</span><span>7% off no Pix</span><span>Em estoque</span><span>Não precisa fixar no chão nem na parede</span>
+    <span>Frete grátis em 12 estados*</span><span>12 meses de garantia</span><span>12x sem juros no cartão</span><span>7% off no Pix</span><span>Em estoque</span><span>Não precisa fixar no chão nem na parede</span>
   </div>
 </div>
 
@@ -635,25 +666,25 @@ body{background:#000}
       <p class="lead h-fade">Smith com barra guiada, crossover de polias móveis, rack de supino e agachamento, pulley, remada baixa e barra fixa no mesmo equipamento. Com duas baterias de pesos injetados de 82 kg ou 122 kg por lado, para treinar pesado em casa, no studio ou no condomínio.</p>
       <div class="price-tag h-fade">
         <div>
-          <div class="price-old">De R$ 20.518,66<span class="off-pill">27% OFF</span></div>
-          <div class="price-now"><small>R$</small>14.890</div>
+          <div class="price-old">De R$ 24.279,24<span class="off-pill">35% OFF</span></div>
+          <div class="price-now"><small>R$</small>15.790</div>
           <span class="price-k">no Pix · a partir de</span>
         </div>
         <div class="price-meta">
-          ou R$ 16.544,44 no cartão<br>
-          em <b>15x de R$ 1.102,96</b> sem juros<br>
-          <span class="pix">◆ 10% off no Pix já aplicado</span>
+          ou R$ 16.978,49 no cartão<br>
+          em <b>12x de R$ 1.414,87</b> sem juros<br>
+          <span class="pix">◆ 7% off no Pix já aplicado</span>
         </div>
-        <div class="off-badge">27%<small>OFF</small></div>
+        <div class="off-badge">35%<small>OFF</small></div>
       </div>
-      <div class="tm-inline h-fade" data-tm style="margin:0 0 22px">Black Friday termina em <span class="tmr"><b data-u="d">0</b><small>d</small><b data-u="h">00</b>:<b data-u="m">00</b>:<b data-u="s">00</b></span></div>
+      <div class="tm-inline h-fade" data-tm style="margin:0 0 22px">Oferta termina em <span class="tmr"><b data-u="d">0</b><small>d</small><b data-u="h">00</b>:<b data-u="m">00</b>:<b data-u="s">00</b></span></div>
       <div class="hero-ctas h-fade">
         <a href="#oferta" class="btn magnetic">Quero o meu Crossover Smith
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a href="#kits" class="btn btn-ghost">Ver os kits</a>
       </div>
       <div class="trust-row h-fade">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><b style="color:var(--text)">Frete grátis</b>&nbsp;na Black Friday*</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><b style="color:var(--text)">Frete grátis</b>&nbsp;em 12 estados*</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>12 meses de garantia</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M6 21V8l6-5 6 5v13M10 21v-6h4v6"/></svg>Não precisa fixar no chão</span>
       </div>
@@ -680,7 +711,7 @@ body{background:#000}
       <div class="chip chip-1"><i>122</i><div>Até 122 kg por lado<small>Baterias de pesos injetados</small></div></div>
       <div class="chip chip-2"><i>16</i><div>Smith com 16 níveis<small>Barra guiada de 2,20 m</small></div></div>
       <div class="chip chip-3"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/></svg></i><div>Polias móveis<small>Trava click rápido</small></div></div>
-      <div class="fg-badge fg-hero" role="img" aria-label="Frete grátis na Black Friday"><svg class="fg-ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="fgp-fg-hero" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs><text><textPath href="#fgp-fg-hero" textLength="474">FRETE GRÁTIS • BLACK FRIDAY • FRETE GRÁTIS • BLACK FRIDAY •</textPath></text></svg><div class="fg-core" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><b>GRÁTIS</b></div></div>
+      <div class="fg-badge fg-hero" role="img" aria-label="Frete grátis em 12 estados"><svg class="fg-ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="fgp-fg-hero" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs><text><textPath href="#fgp-fg-hero" textLength="474">FRETE GRÁTIS • 12 ESTADOS • FRETE GRÁTIS • 12 ESTADOS •</textPath></text></svg><div class="fg-core" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><b>GRÁTIS</b></div></div>
     </div>
   </div>
 </section>
@@ -918,6 +949,36 @@ body{background:#000}
   </div>
 </section>
 
+<!-- HOME GYMS DE CLIENTES -->
+<section class="ugc" id="clientes" aria-label="Home gyms de clientes">
+  <div class="wrap">
+    <div class="ugc-top">
+      <div class="sec-head">
+        <span class="eyebrow rv">Quem já tem em casa</span>
+        <h2 class="display rv">Já está na casa <span class="o">de muita gente.</span></h2>
+        <p class="ugc-rate rv"><span class="ugc-stars" aria-hidden="true">★★★★★</span><span><b>5,0</b> em 15 avaliações de clientes na loja MegaGym</span></p>
+      </div>
+      <div class="ugc-nav"><button type="button" data-ugc="-1" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" data-ugc="1" aria-label="Próximo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button></div>
+    </div>
+  </div>
+  <div class="ugc-scroll">
+    <div class="ugc-track">
+      <article class="ugc-card"><div class="ugc-media"><span class="ugc-tag"><i></i>Vídeo de cliente</span><video src="assets/ugc-v4.mp4" poster="assets/ugc-v4.webp" muted loop playsinline preload="none" aria-label="Vídeo de cliente mostrando a academia em casa"></video><button class="ugc-snd" type="button" aria-label="Ativar som do vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z" fill="currentColor"/><path class="x" d="M16 9l5 6M21 9l-5 6"/><path class="w" d="M15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13"/></svg></button></div><div class="ugc-body"><p class="ugc-cap">Antes x depois: de sala vazia a academia em casa.</p><div class="ugc-who"><b>Cliente MegaGym</b></div></div></article>
+      <article class="ugc-card"><div class="ugc-media"><span class="ugc-tag"><i></i>Foto de cliente</span><img src="assets/ugc-f4.webp" alt="Multi Crossover Smith montado na casa de Nadja M." loading="lazy" width="375" height="500"></div><div class="ugc-body"><q>O aparelho é robusto e com ótimo acabamento [...] Para ter sua própria academia em casa é ótimo e a equipe de vendas foi muito atenciosa. Recomendo!</q><div class="ugc-who"><b>Nadja M.</b><span class="st" aria-label="5 estrelas">★★★★★</span></div></div></article>
+      <article class="ugc-card"><div class="ugc-media"><span class="ugc-tag"><i></i>Vídeo de cliente</span><video src="assets/ugc-v3.mp4" poster="assets/ugc-v3.webp" muted loop playsinline preload="none" aria-label="Vídeo de cliente mostrando a academia em casa"></video><button class="ugc-snd" type="button" aria-label="Ativar som do vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z" fill="currentColor"/><path class="x" d="M16 9l5 6M21 9l-5 6"/><path class="w" d="M15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13"/></svg></button></div><div class="ugc-body"><q>Minha academia ficou linda... e completinha... estamos adorando.</q><div class="ugc-who"><b>Rcardo C.</b><span class="st" aria-label="5 estrelas">★★★★★</span></div></div></article>
+      <article class="ugc-card"><div class="ugc-media"><span class="ugc-tag"><i></i>Foto de cliente</span><img src="assets/ugc-f1.webp" alt="Multi Crossover Smith montado na casa de Lucas S." loading="lazy" width="375" height="500"></div><div class="ugc-body"><q>Excelente equipamento! Chegou antes do prazo, fácil montagem e perfeito pra fazer os exercícios. Recomendo.</q><div class="ugc-who"><b>Lucas S.</b><span class="st" aria-label="5 estrelas">★★★★★</span></div></div></article>
+      <article class="ugc-card"><div class="ugc-media"><span class="ugc-tag"><i></i>Vídeo de cliente</span><video src="assets/ugc-v5.mp4" poster="assets/ugc-v5.webp" muted loop playsinline preload="none" aria-label="Vídeo de cliente mostrando a academia em casa"></video><button class="ugc-snd" type="button" aria-label="Ativar som do vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z" fill="currentColor"/><path class="x" d="M16 9l5 6M21 9l-5 6"/><path class="w" d="M15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13"/></svg></button></div><div class="ugc-body"><p class="ugc-cap">Cliente mostrando a academia que montou em casa.</p><div class="ugc-who"><b>Cliente MegaGym</b></div></div></article>
+      <article class="ugc-card"><div class="ugc-media"><span class="ugc-tag"><i></i>Foto de cliente</span><img src="assets/ugc-f3.webp" alt="Multi Crossover Smith montado na casa de Juliana M." loading="lazy" width="375" height="500"></div><div class="ugc-body"><q>Estou simplesmente apaixonada pela minha estação crossover! Ela superou todas as minhas expectativas.</q><div class="ugc-who"><b>Juliana M.</b><span class="st" aria-label="5 estrelas">★★★★★</span></div></div></article>
+      <article class="ugc-card"><div class="ugc-media"><span class="ugc-tag"><i></i>Vídeo de cliente</span><video src="assets/ugc-v1.mp4" poster="assets/ugc-v1.webp" muted loop playsinline preload="none" aria-label="Vídeo de cliente mostrando a academia em casa"></video><button class="ugc-snd" type="button" aria-label="Ativar som do vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z" fill="currentColor"/><path class="x" d="M16 9l5 6M21 9l-5 6"/><path class="w" d="M15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13"/></svg></button></div><div class="ugc-body"><q>Este Multi Crossover com Smith ficou ótimo, com o Smith frontal ficou bastante funcional.</q><div class="ugc-who"><b>Renato R.</b><span class="st" aria-label="5 estrelas">★★★★★</span></div></div></article>
+      <article class="ugc-card"><div class="ugc-media"><span class="ugc-tag"><i></i>Foto de cliente</span><img src="assets/ugc-f2.webp" alt="Multi Crossover Smith montado na casa de Claudio R." loading="lazy" width="375" height="500"></div><div class="ugc-body"><q>Produto de ótima qualidade, estou muito satisfeito.</q><div class="ugc-who"><b>Claudio R.</b><span class="st" aria-label="5 estrelas">★★★★★</span></div></div></article>
+      <article class="ugc-card"><div class="ugc-media"><span class="ugc-tag"><i></i>Vídeo de cliente</span><video src="assets/ugc-v2.mp4" poster="assets/ugc-v2.webp" muted loop playsinline preload="none" aria-label="Vídeo de cliente mostrando a academia em casa"></video><button class="ugc-snd" type="button" aria-label="Ativar som do vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z" fill="currentColor"/><path class="x" d="M16 9l5 6M21 9l-5 6"/><path class="w" d="M15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13"/></svg></button></div><div class="ugc-body"><q>Muito bem construído, muito bem acabado, uma infinidade de possibilidades de exercícios.</q><div class="ugc-who"><b>Support F.</b><span class="st" aria-label="5 estrelas">★★★★★</span></div></div></article>
+      <article class="ugc-card"><div class="ugc-media"><span class="ugc-tag"><i></i>Foto de cliente</span><img src="assets/ugc-f5.webp" alt="Multi Crossover Smith montado na casa de Jeovana L." loading="lazy" width="375" height="500"></div><div class="ugc-body"><q>O equipamento é bonito, robusto [...] e funciona perfeitamente para os treinos em casa.</q><div class="ugc-who"><b>Jeovana L.</b><span class="st" aria-label="5 estrelas">★★★★★</span></div></div></article>
+      <article class="ugc-card"><div class="ugc-media"><span class="ugc-tag"><i></i>Foto de cliente</span><img src="assets/ugc-f6.webp" alt="Multi Crossover Smith montado na casa de Mano L." loading="lazy" width="375" height="500"></div><div class="ugc-body"><q>No site tem o vídeo detalhado da montagem e ajudou muito. Estou gostando muito.</q><div class="ugc-who"><b>Mano L.</b><span class="st" aria-label="5 estrelas">★★★★★</span></div></div></article>
+    </div>
+  </div>
+  <div class="wrap"><p class="ugc-note">Fotos, vídeos e comentários enviados por clientes da MegaGym.</p></div>
+</section>
+
 <!-- KITS -->
 <section class="calc" id="kits">
   <div class="wrap">
@@ -962,7 +1023,7 @@ body{background:#000}
         </div>
         <ul class="kit-lista" data-b="kit-lista"></ul>
         <div class="kit-preco">
-          <div><span>No Pix</span><b>R$ <i data-b="pix" style="font-style:normal">14.890,00</i></b><small>ou 15x de R$ <i data-b="parcela" style="font-style:normal">1.102,96</i> sem juros</small></div>
+          <div><span>No Pix</span><b>R$ <i data-b="pix" style="font-style:normal">15.990,00</i></b><small>ou 12x de R$ <i data-b="parcela" style="font-style:normal">1.432,80</i> sem juros</small></div>
           <a href="#oferta" class="btn magnetic">Quero este
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
@@ -1000,16 +1061,16 @@ body{background:#000}
 </section>
 
 <!-- PRICE DROP -->
-<section class="pdrive" aria-label="De R$ 20.518,66 por R$ 14.890 no Pix, 27% OFF na Black Friday">
+<section class="pdrive" aria-label="De R$ 24.279,24 por R$ 15.790 no Pix, 35% OFF no Mega Saldão">
   <div class="pd-wipe" aria-hidden="true"></div>
   <div class="pd-stage">
     <div class="pd-old" aria-hidden="true"><small>Preço normal</small><div class="pd-old-n"><span>R$</span><span>&nbsp;</span><span>2</span><span>0</span><span>.</span><span>5</span><span>1</span><span>8</span><i class="pd-strike"></i></div></div>
     <div class="pd-final">
-      <small class="pd-k">Na Black Friday, no Pix, a partir de</small>
+      <small class="pd-k">No Mega Saldão, no Pix, a partir de</small>
       <b class="pd-new"><span>R$</span> <span>1</span><span>4</span><span>.</span><span>8</span><span>9</span><span>0</span></b>
-      <p class="pd-sub">ou R$ 16.544,44 em 15x de R$ 1.102,96 sem juros · frete grátis Black Friday*</p>
+      <p class="pd-sub">ou R$ 16.978,49 em 12x de R$ 1.414,87 sem juros · frete grátis em 12 estados*</p>
       <div class="pd-urg" data-tm>
-        <b class="pd-ltd">Oferta de Black Friday</b>
+        <b class="pd-ltd">Oferta Mega Saldão</b>
         <span class="pd-tlabel">Esta condição termina em</span>
         <div class="pd-timer" role="timer"><div><b data-u="d">0</b><small>dias</small></div><i>:</i><div><b data-u="h">00</b><small>h</small></div><i>:</i><div><b data-u="m">00</b><small>min</small></div><i>:</i><div><b data-u="s">00</b><small>seg</small></div></div>
         <span class="pd-limit"><i></i>Preço e frete grátis válidos enquanto durar a campanha</span>
@@ -1025,22 +1086,22 @@ body{background:#000}
 <section class="offer" id="oferta">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow rv">Oferta de Black Friday</span>
+      <span class="eyebrow rv">Oferta Mega Saldão</span>
       <h2 class="display rv">Garanta o seu <span class="o">Crossover Smith.</span></h2>
-      <p class="lead rv">Desconto de Black Friday, frete grátis* e 12 meses de garantia. Escolha a configuração e finalize direto no checkout da MegaGym.</p>
+      <p class="lead rv">Desconto do Mega Saldão, frete grátis em 12 estados* e 12 meses de garantia. Escolha a configuração e finalize direto no checkout da MegaGym.</p>
     </div>
 
     <div class="offer-grid">
       <div class="card main rv">
-        <span class="card-flag">Oferta de Black Friday</span>
-        <div class="card-img"><img class="smith" src="assets/smith-cut.webp" alt="Multi Crossover Smith com rack integrado e barra guiada" loading="lazy" width="1200" height="1600"><div class="fg-badge fg-card" role="img" aria-label="Frete grátis na Black Friday"><svg class="fg-ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="fgp-fg-card" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs><text><textPath href="#fgp-fg-card" textLength="474">FRETE GRÁTIS • BLACK FRIDAY • FRETE GRÁTIS • BLACK FRIDAY •</textPath></text></svg><div class="fg-core" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><b>GRÁTIS</b></div></div></div>
+        <span class="card-flag">Oferta Mega Saldão</span>
+        <div class="card-img"><img class="smith" src="assets/smith-cut.webp" alt="Multi Crossover Smith com rack integrado e barra guiada" loading="lazy" width="1200" height="1600"><div class="fg-badge fg-card" role="img" aria-label="Frete grátis em 12 estados"><svg class="fg-ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="fgp-fg-card" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs><text><textPath href="#fgp-fg-card" textLength="474">FRETE GRÁTIS • 12 ESTADOS • FRETE GRÁTIS • 12 ESTADOS •</textPath></text></svg><div class="fg-core" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><b>GRÁTIS</b></div></div></div>
         <div>
           <h3>Multi Crossover Smith com Rack + Barra Guiada</h3>
           <span class="resumo" data-b="resumo" aria-live="polite">Unidade · Laranja · 2 baterias de 82 kg</span>
-          <div class="from">De <s>R$ <span data-b="de">20.518,66</span></s> por</div>
-          <div class="big"><small>R$</small><span data-b="pix-int">14.890</span><span class="cents" data-b="pix-cents">,00</span></div>
-          <span class="pix">◆ no Pix, com 10% off · <span data-b="off">27%</span> OFF</span>
-          <div class="inst" style="margin-top:10px">ou R$ <span data-b="cartao">16.544,44</span> em <b>15x de R$ <span data-b="parcela">1.102,96</span></b> sem juros</div>
+          <div class="from">De <s>R$ <span data-b="de">24.586,78</span></s> por</div>
+          <div class="big"><small>R$</small><span data-b="pix-int">15.990</span><span class="cents" data-b="pix-cents">,00</span></div>
+          <span class="pix">◆ no Pix, com 7% off · <span data-b="off">35%</span> OFF</span>
+          <div class="inst" style="margin-top:10px">ou R$ <span data-b="cartao">17.193,55</span> em <b>12x de R$ <span data-b="parcela">1.432,80</span></b> sem juros</div>
           <div class="opt">
             <span class="opt-k">Conjunto</span>
             <div class="opt-g" role="group" aria-label="Conjunto">
@@ -1063,9 +1124,9 @@ body{background:#000}
               <button type="button" data-opt="bat" data-val="122">2 × 122 kg</button>
             </div>
           </div>
-          <div class="card-cd" data-tm>Black Friday termina em <span class="tmr"><b data-u="d">0</b><small>d</small><b data-u="h">00</b>:<b data-u="m">00</b>:<b data-u="s">00</b></span></div>
+          <div class="card-cd" data-tm>Oferta termina em <span class="tmr"><b data-u="d">0</b><small>d</small><b data-u="h">00</b>:<b data-u="m">00</b>:<b data-u="s">00</b></span></div>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg><b>Frete grátis na Black Friday*</b></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg><b>Frete grátis em 12 estados*</b></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>12 meses de garantia MegaGym</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Puxadores, corda e tornozeleiras inclusos</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Não precisa fixar no chão nem na parede</li>
@@ -1091,7 +1152,7 @@ body{background:#000}
       <div class="g rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div><b>12 meses de garantia</b><span>Garantia MegaGym para o equipamento</span></div></div>
       <div class="g rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><div><b>Montagem simplificada</b><span>Instalação mais intuitiva e organizada</span></div></div>
       <div class="g rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg><div><b>Compra segura</b><span>Finalize no checkout oficial da MegaGym</span></div></div>
-      <div class="g rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><div><b>15x sem juros no cartão</b><span>Ou 10% off no Pix</span></div></div>
+      <div class="g rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><div><b>12x sem juros no cartão</b><span>Ou 7% off no Pix</span></div></div>
     </div>
   </div>
 </section>
@@ -1111,7 +1172,7 @@ body{background:#000}
       <div class="qa"><button type="button" aria-expanded="false">O que vem na unidade e o que muda nos kits?<i></i></button><div class="qa-body"><div><p>A unidade traz a estação, dois suportes cavalete, dois suportes de barra, puxadores de 97 cm e 51 cm, corda, dois puxadores de crossover e duas tornozeleiras. Os kits somam banco, barra livre, cadeira extensora, banco pulley, anilhas e até bike ou esteira. A lista completa de cada um está na seção Kits.</p></div></div></div>
       <div class="qa"><button type="button" aria-expanded="false">Em quanto tempo chega?<i></i></button><div class="qa-body"><div><p>Este equipamento pede até 5 dias de preparação antes do envio. Esse período já está incluso na previsão de entrega que aparece no checkout, quando você informa o seu CEP.</p></div></div></div>
       <div class="qa"><button type="button" aria-expanded="false">Serve para a minha altura e peso?<i></i></button><div class="qa-body"><div><p>Ele é indicado para usuários de até 2,00 m de altura e suporta até 150 kg de peso do usuário.</p></div></div></div>
-      <div class="qa"><button type="button" aria-expanded="false">Quais as formas de pagamento e a garantia?<i></i></button><div class="qa-body"><div><p>Cartão em até 15x sem juros e Pix com 10% de desconto. A garantia é de 12 meses.</p></div></div></div>
+      <div class="qa"><button type="button" aria-expanded="false">Quais as formas de pagamento e a garantia?<i></i></button><div class="qa-body"><div><p>Cartão em até 12x sem juros e Pix com 7% de desconto. A garantia é de 12 meses.</p></div></div></div>
     </div>
   </div>
 </section>
@@ -1121,9 +1182,9 @@ body{background:#000}
   <div class="final-bg" aria-hidden="true"></div>
   <div class="wrap">
     <img class="final-smith rv" src="assets/smith-cut-600.webp" alt="" aria-hidden="true" loading="lazy" width="600" height="800">
-    <h2 class="display rv">Chega de fila.<br><span class="o">Treine na sua.</span></h2>
-    <p class="lead rv">Smith, crossover e rack em um único equipamento, a partir de R$ 14.890 no Pix e com frete grátis na Black Friday*.</p>
-    <p class="final-tm rv" data-tm>Black Friday termina em <span class="tmr"><b data-u="d">0</b><small>d</small><b data-u="h">00</b>:<b data-u="m">00</b>:<b data-u="s">00</b></span></p>
+    <h2 class="display rv">Chega de fila.<br><span class="o">Treine na sua&nbsp;casa.</span></h2>
+    <p class="lead rv">Smith, crossover e rack em um único equipamento, a partir de R$ 15.790 no Pix e com frete grátis em 12 estados*.</p>
+    <p class="final-tm rv" data-tm>Oferta termina em <span class="tmr"><b data-u="d">0</b><small>d</small><b data-u="h">00</b>:<b data-u="m">00</b>:<b data-u="s">00</b></span></p>
     <a href="#oferta" class="btn magnetic rv">Garantir o meu Crossover Smith
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
@@ -1133,13 +1194,13 @@ body{background:#000}
 <footer class="footer">
   <div class="wrap footer-in">
     <img src="assets/logo.png" alt="MegaGym" width="800" height="206">
-    <p>*Frete grátis válido durante a campanha de Black Friday. Confirme a disponibilidade e o prazo para o seu CEP no checkout. Preços e condições sujeitos a alteração sem aviso prévio.</p>
+    <p>*Frete grátis em 12 estados, conforme a região do CEP. Confirme a disponibilidade e o prazo para o seu CEP no checkout. Preços e condições sujeitos a alteração sem aviso prévio.</p>
     <p>© MegaGym Equipamentos</p>
   </div>
 </footer>
 
 <div class="sticky-cta" id="stickyCta">
-  <div class="p"><b>R$ <span data-b="pix-int">14.890</span></b><span>no Pix · 15x R$ <span data-b="parcela">1.102,96</span><span data-tm> · termina em <span class="tmr"><b data-u="d">0</b><small>d</small><b data-u="h">00</b>:<b data-u="m">00</b></span></span></span></div>
+  <div class="p"><b>R$ <span data-b="pix-int">15.990</span></b><span>no Pix · 12x R$ <span data-b="parcela">1.432,80</span><span data-tm> · termina em <span class="tmr"><b data-u="d">0</b><small>d</small><b data-u="h">00</b>:<b data-u="m">00</b></span></span></span></div>
   <a href="#oferta" class="btn">Comprar</a>
 </div>
 
@@ -1163,27 +1224,27 @@ body{background:#000}
   /* ---------- CONFIGURAÇÃO DA OFERTA (edite aqui) ---------- */
   // Fim real da campanha. Quando a data passa, os contadores somem sozinhos.
   const OFERTA_FIM = new Date('2026-11-27T23:59:59-03:00');
-  const PIX_OFF = 0.10; // 10% de desconto no Pix
-  const PARCELAS = 15;  // parcelas sem juros
+  const PIX_OFF = 0.07; // 7% de desconto no Pix
+  const PARCELAS = 12;  // parcelas sem juros
   const CART = 'https://megagym.com.br/cart/';
   // conjunto | cor (P preto, L laranja) | bateria | id da variante | preço | preço "de"
   const VARIANTES = [
-    ['uni','P',82,52078340538642,16544.44,20518.66],['uni','P',122,52078340571410,19433.33,26385.33],
-    ['uni','L',82,52078340604178,16544.44,20518.66],['uni','L',122,52078340636946,19433.33,26385.33],
-    ['k1','P',82,52141758087442,17776.67,24302.67],['k1','P',122,52141758316818,20655.55,28805.33],
-    ['k1','L',82,52141758546194,17776.67,24302.67],['k1','L',122,52141758775570,20655.55,28805.33],
-    ['k2','P',82,52141758120210,18544.44,26033.34],['k2','P',122,52141758349586,21544.44,30492.00],
-    ['k2','L',82,52141758578962,18544.44,26033.34],['k2','L',122,52141758808338,21544.44,30492.00],
-    ['k3','P',82,52141758152978,20655.55,28438.66],['k3','P',122,52141758382354,23544.44,32941.33],
-    ['k3','L',82,52141758611730,20655.55,28438.66],['k3','L',122,52141758841106,23655.55,32941.33],
-    ['k4','P',82,52141758185746,20544.44,29025.33],['k4','P',122,52141758415122,23499.00,33572.00],
-    ['k4','L',82,52141758644498,20544.44,29025.33],['k4','L',122,52141758873874,23499.00,33572.00],
-    ['k5','P',82,52141758218514,23665.55,32516.00],['k5','P',122,52141758447890,26554.44,37062.67],
-    ['k5','L',82,52141758677266,23665.55,32516.00],['k5','L',122,52141758906642,26554.44,37062.67],
-    ['k6a','P',82,52141758251282,24655.55,33425.33],['k6a','P',122,52141758480658,27544.44,37972.00],
-    ['k6a','L',82,52141758710034,24766.67,33425.33],['k6a','L',122,52141758939410,27655.55,37972.00],
-    ['k6b','P',82,52141758284050,24655.55,33425.33],['k6b','P',122,52141758513426,27544.44,37972.00],
-    ['k6b','L',82,52141758742802,24766.67,33425.33],['k6b','L',122,52141758972178,27655.55,37972.00]
+    ['uni','P',82,52078340538642,16978.49,24279.24],['uni','P',122,52078340571410,19774.19,28277.09],
+    ['uni','L',82,52078340604178,17193.55,24586.78],['uni','L',122,52078340636946,19881.72,28430.86],
+    ['k1','P',82,52141758087442,18591.40,25990.78],['k1','P',122,52141758316818,21387.10,30583.55],
+    ['k1','L',82,52141758546194,18698.92,26141.09],['k1','L',122,52141758775570,21387.10,30583.55],
+    ['k2','P',82,52141758120210,19666.67,27494.00],['k2','P',122,52141758349586,22462.37,31402.39],
+    ['k2','L',82,52141758578962,19881.72,27794.64],['k2','L',122,52141758808338,22569.89,31552.71],
+    ['k3','P',82,52141758152978,21279.57,30429.79],['k3','P',122,52141758382354,24075.27,34427.64],
+    ['k3','L',82,52141758611730,21494.62,30737.31],['k3','L',122,52141758841106,24182.80,34581.40],
+    ['k4','P',82,52141758185746,21494.62,30049.48],['k4','P',122,52141758415122,24290.32,34735.16],
+    ['k4','L',82,52141758644498,21709.68,30350.13],['k4','L',122,52141758873874,24397.85,34888.93],
+    ['k5','P',82,52141758218514,23967.74,34273.87],['k5','P',122,52141758447890,26763.44,38271.72],
+    ['k5','L',82,52141758677266,24182.80,34581.40],['k5','L',122,52141758906642,26870.97,38425.49],
+    ['k6a','P',82,52141758251282,25150.54,35965.27],['k6a','P',122,52141758480658,27946.24,39963.12],
+    ['k6a','L',82,52141758710034,25365.59,36272.79],['k6a','L',122,52141758939410,28053.76,40116.88],
+    ['k6b','P',82,52141758284050,25258.06,36119.03],['k6b','P',122,52141758513426,28053.76,40116.88],
+    ['k6b','L',82,52141758742802,25365.59,36272.79],['k6b','L',122,52141758972178,28161.29,40270.64]
   ];
   const BASE = ['Puxador pulley curvado de 97 cm','Puxador pulley reto de 51 cm','2 puxadores de crossover','Puxador corda','2 tornozeleiras'];
   const ANILHAS80 = '80 kg em anilhas emborrachadas (2 a 20 kg)';
@@ -1331,9 +1392,9 @@ body{background:#000}
     [...el.childNodes].forEach(n=>{
       if(n.nodeType===3){
         const frag=document.createDocumentFragment();
-        n.textContent.split(/(\s+)/).forEach(t=>{
+        n.textContent.split(/([ \t\r\n]+)/).forEach(t=>{
           if(!t)return;
-          if(/^\s+$/.test(t)){frag.appendChild(document.createTextNode(' '));return}
+          if(/^[ \t\r\n]+$/.test(t)){frag.appendChild(document.createTextNode(' '));return}
           const w=document.createElement('span');w.className='wd';const i=document.createElement('i');i.textContent=t;w.appendChild(i);frag.appendChild(w);
         });
         n.replaceWith(frag);
@@ -1514,6 +1575,36 @@ body{background:#000}
 
   ScrollTrigger.sort(); ScrollTrigger.refresh();
   window.addEventListener('load',()=>{ScrollTrigger.sort();ScrollTrigger.refresh()});
+})();
+</script>
+<script>
+/* Home gyms de clientes: setas, vídeo toca só quando visível, som sob demanda */
+(function(){
+  var sc=document.querySelector('.ugc-scroll'); if(!sc) return;
+  var prev=document.querySelector('[data-ugc="-1"]'), next=document.querySelector('[data-ugc="1"]');
+  function step(){var c=sc.querySelector('.ugc-card');return c?c.getBoundingClientRect().width+16:300}
+  function upd(){prev.disabled=sc.scrollLeft<4;next.disabled=sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-4}
+  prev.addEventListener('click',function(){sc.scrollBy({left:-step(),behavior:'smooth'})});
+  next.addEventListener('click',function(){sc.scrollBy({left:step(),behavior:'smooth'})});
+  sc.addEventListener('scroll',upd,{passive:true}); window.addEventListener('resize',upd); upd();
+  var vids=[].slice.call(sc.querySelectorAll('video'));
+  var calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function silence(except){vids.forEach(function(v){if(v!==except){v.muted=true;var b=v.parentNode.querySelector('.ugc-snd');b.classList.remove('on');b.setAttribute('aria-label','Ativar som do vídeo')}})}
+  vids.forEach(function(v){
+    var b=v.parentNode.querySelector('.ugc-snd');
+    b.addEventListener('click',function(){
+      var ligar=v.muted; silence(v); v.muted=!ligar; b.classList.toggle('on',ligar);
+      b.setAttribute('aria-label',ligar?'Desativar som do vídeo':'Ativar som do vídeo');
+      if(ligar){v.currentTime=0;var p=v.play();if(p&&p.catch)p.catch(function(){})}
+    });
+  });
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
+      if(e.isIntersecting&&e.intersectionRatio>=.6&&(!calm||!v.muted)){var p=v.play();if(p&&p.catch)p.catch(function(){})}
+      else if(!e.isIntersecting||e.intersectionRatio<.6){v.pause();if(!v.muted){silence(null)}}
+    })},{threshold:[0,.6]});
+    vids.forEach(function(v){io.observe(v)});
+  }
 })();
 </script>
 </body>
